@@ -1,0 +1,7 @@
+# Q01: abs(), round() and pow()
+n = float(input("Enter a number: "))
+base = float(input("Enter power base: "))
+exp = int(input("Enter exponent: "))
+print("Absolute:", abs(n))
+print("Rounded:", round(n))
+print("Power:", pow(base, exp))

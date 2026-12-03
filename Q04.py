@@ -1,0 +1,6 @@
+# Q04: Type conversion using int(), float() and str()
+i = int(input("Enter an integer: "))
+f = float(input("Enter a decimal number: "))
+print("Integer to float:", float(i), type(float(i)))
+print("Float to integer:", int(f), type(int(f)))
+print("Integer to string:", str(i), type(str(i)))
